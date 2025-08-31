@@ -1,0 +1,12 @@
+{
+  "name": "com.apple.unityplugin.gamekit",
+  "version": "3.0.2",
+  "displayName": "Apple UnityPlugin GameKit",
+  "unity": "2020.3",
+  "author": {
+    "name": "Anh Nguyen"
+  },
+  "dependencies": {
+    "com.apple.unityplugin.core": "3.1.8"
+  }
+}
